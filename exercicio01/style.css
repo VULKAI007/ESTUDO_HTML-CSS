@@ -1,0 +1,29 @@
+/* MODIFICADOR DE LAYOUT DA PÁGINA EM HTML */
+
+body {
+    margin: 20px 10px auto;
+    padding: auto;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none; /* tira o sublinhado */
+    margin-top: 10px;
+    margin-right: 4px;
+    border-radius: 15px;
+    background-color: blue;
+    color: rgb(236, 236, 236);
+    padding: 10px 20px;
+}
+
+p{
+    margin-bottom: 10px;
+
+}
+
+
+
+
+
+
